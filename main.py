@@ -16,5 +16,5 @@ def main():
     print("Workflow finished.")
 
 
-if name == "main":
+if --name-- == "--main--":
     main()
