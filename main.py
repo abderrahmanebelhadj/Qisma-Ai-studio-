@@ -1,4 +1,5 @@
 from clipper import create_short_clips
+from formatter import format_for_tiktok
 from intake import collect_video
 
 
@@ -12,9 +13,13 @@ def main():
         return
 
     clips = create_short_clips(video_path, segment_seconds=30)
-    print("Generated clips:", clips)
-    print("Workflow finished.")
+    if not clips:
+        print("Workflow stopped: no clips created.")
+        return
 
+    tiktok_clips = format_for_tiktok(clips)
+    print("TikTok-ready clips:", tiktok_clips)
+    print("Workflow finished.")
 
 if __name__ == "__main-__":
     main()
