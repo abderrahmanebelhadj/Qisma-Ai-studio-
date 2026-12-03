@@ -16,5 +16,5 @@ def main():
     print("Workflow finished.")
 
 
-if __name__ == "__main__":
+if name == "main":
     main()
